@@ -1,6 +1,9 @@
 // https://github.com/TheSillyDoggo/GeodeMenu/blob/1d67f0216adca9c37debc1e7267effb269e6df96/src/Hacks/Universal/ShowTouches/TouchTrail.hpp
 
 #pragma once
+#include <Geode/Geode.hpp>
+
+using namespace geode::prelude;
 
 class CCTouchTrail : public cocos2d::CCNode {
 public:
